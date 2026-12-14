@@ -12,7 +12,6 @@ const BADGE = {
     marginBottom: '0.25rem',
   },
   category: { background: '#2a2a2a', color: '#c8a96e', border: '1px solid #3a3a3a' },
-  flavor: { background: '#1e2a1e', color: '#7ec87e', border: '1px solid #2a3a2a' },
   method: { background: '#1e1e2a', color: '#9090e0', border: '1px solid #2a2a3a' },
   protein: { background: '#2a1e1e', color: '#e09090', border: '1px solid #3a2a2a' },
 }
@@ -45,7 +44,7 @@ export default function RecipeCard({ recipe, onClick }) {
         </div>
         <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center' }}>
           {recipe.category && <span style={{ ...BADGE.base, ...BADGE.category }}>{recipe.category}</span>}
-          {recipe.flavor_profile && <span style={{ ...BADGE.base, ...BADGE.flavor }}>{recipe.flavor_profile}</span>}
+          {recipe.flavor_profile && <span style={{ ...BADGE.base, ...BADGE.category }}>{recipe.flavor_profile}</span>}
           {recipe.cook_method && (
             <span style={{ ...BADGE.base, ...BADGE.method }}>
               {METHOD_ICON[recipe.cook_method]} {recipe.cook_method}
