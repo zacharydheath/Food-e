@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { supabase } from '../lib/supabase'
+import Logo from './Logo'
 
 export default function Auth() {
   const [email, setEmail] = useState('')
@@ -31,7 +32,7 @@ export default function Auth() {
       padding: '2rem',
     }}>
       <div style={{ textAlign: 'center', marginBottom: '3rem' }}>
-        <div style={{ fontSize: '3rem', marginBottom: '0.5rem' }}>🍴</div>
+        <Logo size={56} style={{ color: '#c8a96e', margin: '0 auto 0.5rem' }} />
         <h1 style={{ color: '#fff', fontSize: '2rem', fontWeight: 700, margin: 0 }}>Food-e</h1>
         <p style={{ color: '#888', marginTop: '0.5rem', fontSize: '0.95rem' }}>Your personal recipe collection</p>
       </div>

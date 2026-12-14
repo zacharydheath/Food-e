@@ -7,12 +7,13 @@ import AddEditRecipe from './components/AddEditRecipe'
 import RecipeImport from './components/RecipeImport'
 import RecipeBooks from './components/RecipeBooks'
 import Settings from './components/Settings'
+import Logo from './components/Logo'
 
 function ProtectedRoute({ children }) {
   const { user, loading } = useAuth()
   if (loading) return (
     <div style={{ background: '#121212', minHeight: '100dvh', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
-      <p style={{ color: '#444', fontSize: '1.2rem' }}>🍴</p>
+      <Logo size={28} style={{ color: '#444' }} />
     </div>
   )
   if (!user) return <Navigate to="/auth" replace />

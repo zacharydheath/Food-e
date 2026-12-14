@@ -1,4 +1,5 @@
 import { useNavigate, useLocation } from 'react-router-dom'
+import Logo from './Logo'
 
 export default function NavBar({ onShuffle }) {
   const navigate = useNavigate()
@@ -20,9 +21,9 @@ export default function NavBar({ onShuffle }) {
       padding: '0.75rem 1rem',
       paddingTop: 'calc(0.75rem + env(safe-area-inset-top))',
     }}>
-      <span style={{ color: '#c8a96e', fontWeight: 700, fontSize: '1.2rem', cursor: 'pointer' }}
+      <span style={{ color: '#c8a96e', fontWeight: 700, fontSize: '1.2rem', cursor: 'pointer', display: 'inline-flex', alignItems: 'center', gap: '0.4rem' }}
         onClick={() => navigate('/')}>
-        🍴 Food-e
+        <Logo size={24} /> Food-e
       </span>
       <div style={{ display: 'flex', gap: '1.25rem', alignItems: 'center' }}>
         <NavIcon label="⭐" title="Favorites" onClick={() => navigate('/favorites')} active={location.pathname === '/favorites'} />
